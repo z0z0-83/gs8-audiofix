@@ -24,4 +24,4 @@
 
 Спасибо BoroBro за [gs8-source-test](https://github.com/BoroBro/gs8-source-test/commit/156aed569faafa189b5a3754380feb8235990d15) и [gs8-wheel-keys](https://github.com/BoroBro/gs8-wheel-keys). Объявления двух интерфейсов в рабочем проекте 0.4 совпадают с локальной копией gs8-source-test. Для независимой проверки мы восстановили пять сигнатур и порядок вызовов по штатному ZHLogic, заменили имена параметров и заново сгенерировали Binder-код средствами Android SDK. Полученный classes.dex побайтно совпал с оригиналом 0.4. Реализации ZHLogic и приложения BoroBro в APK не обнаружены.
 
-Исходные AIDL и декомпиляции в репозиторий не входят. [Open Head Unit](https://github.com/andreknieriem/open-headunit) используется отдельно. Публичная лицензия на собственный код пока не выбрана. См. [условия](NOTICE.md).
+Исходные AIDL и декомпиляции в репозиторий не входят. [Open Head Unit](https://github.com/andreknieriem/open-headunit) используется отдельно. См. [происхождение и сведения об используемых компонентах](NOTICE.md).
