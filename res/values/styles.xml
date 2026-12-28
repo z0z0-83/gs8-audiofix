@@ -1,0 +1,11 @@
+<resources>
+<style name="AppTheme" parent="@android:style/Theme.Material.NoActionBar">
+<item name="android:windowBackground">#10171E</item>
+<item name="android:colorAccent">#5DE2C1</item>
+<item name="android:statusBarColor">#10171E</item>
+<item name="android:navigationBarColor">#10171E</item>
+<item name="android:fontFamily">sans</item>
+<item name="android:windowActionModeOverlay">true</item>
+</style>
+<string name="app_name">GS8 AudioFix</string>
+</resources>
